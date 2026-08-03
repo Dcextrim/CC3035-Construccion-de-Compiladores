@@ -1,0 +1,10 @@
+services:
+  antlr:
+    build: .
+    volumes:
+      # Mount current directory to /workspace for your .g4 grammars
+      - ./workspace:/workspace
+    working_dir: /workspace
+    # Override command to keep container running for interactive use
+    stdin_open: true
+    tty: true

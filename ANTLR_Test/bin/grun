@@ -1,0 +1,6 @@
+#!/bin/sh
+# Wrapper for the ANTLR TestRig ("grun"): parses input with a compiled grammar
+# and can print the token stream (-tokens) or the parse tree (-tree).
+# Usage: grun GrammarName startRule [-tokens] [-tree] [input-file]
+ANTLR_JAR="$(ls /usr/local/lib/antlr-*-complete.jar 2>/dev/null | head -n1)"
+exec java -Xmx500M -cp "${ANTLR_JAR}:${CLASSPATH}" org.antlr.v4.gui.TestRig "$@"

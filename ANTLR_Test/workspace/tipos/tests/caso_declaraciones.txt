@@ -1,0 +1,6 @@
+int x;
+x = 5;
+string s;
+s = "hola";
+int y;
+y = x + s; // debe reportarse como error de tipos

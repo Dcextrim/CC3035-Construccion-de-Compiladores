@@ -1,0 +1,16 @@
+.DS_Store
+
+# ANTLR-generated artifacts (regenerate with `antlr4 YourGrammar.g4`)
+*.tokens
+*.interp
+.antlr/
+
+# Compiled Java
+*.class
+
+# Generated parser/lexer sources (unambiguous ANTLR output names).
+# Hand-written listeners/visitors won't match these, so commit those normally.
+*Lexer.java
+*Parser.java
+*BaseListener.java
+*BaseVisitor.java
